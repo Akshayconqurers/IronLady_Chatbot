@@ -1,0 +1,21 @@
+# Node modules (don't upload huge libraries)
+node_modules/
+*/node_modules/
+
+# Environment files (never push API keys)
+.env
+
+# Build outputs
+dist/
+build/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# IDE / OS specific files
+.DS_Store
+Thumbs.db
+.vscode/
